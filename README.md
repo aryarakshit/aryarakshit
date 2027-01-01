@@ -2,7 +2,7 @@
 
 **Blue Team Trainee | Threat Detection, Phishing Analysis & Security Automation**
 
-Barasat, India · [LinkedIn](https://www.linkedin.com/in/aryarakshit) · [aryarakshit@outlook.in](mailto:aryarakshit@outlook.in)
+India · [LinkedIn](https://www.linkedin.com/in/aryarakshit) · [aryarakshit@outlook.in](mailto:aryarakshit@outlook.in)
 
 ## Summary
 
